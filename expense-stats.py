@@ -1,4 +1,4 @@
-'''
+
 expense = [200,49,298,5,50,10]
 total = 0
 larger = expense[0]
@@ -28,7 +28,7 @@ while n <= 50:
  
 print("FINISHED")
 
-'''
+
 expenses= int(input("HOW MUCH DID YOU SPENT: "))
 total=0
 count=0
