@@ -43,16 +43,17 @@ else:
     print("average: 0")
 print(f"TOTAL expens and count : {total} {count} " )
 
+'''
 
 def largest_of(expense):
     if len(expense)==0:
         return None
+    larger=expense[0]
     for item in expense:
-      larger=expense[0]
       if item>larger:
          larger=item
-      return larger
-print(f"LARGER IS :{largest_of([])} ")
+    return larger
+#print(f"LARGER IS :{largest_of([])} ")
 
 
 def smallest_of(expenses):
@@ -63,9 +64,9 @@ def smallest_of(expenses):
         if item<smallest:
             smallest=item
     return smallest
-print(f"The smallest is : {smallest_of([123,45,6,88,0,7])}")
+#print(f"The smallest is : {smallest_of([123,45,6,88,0,7])}")
 
-'''
+
 
 def average_of(expenses):
     if len(expenses)==0:
@@ -77,4 +78,28 @@ def average_of(expenses):
         total=total+item
     average=total/count
     return average
-print(f"The average is: {average_of([-30,-20,50]):.2f}")
+#print(f"The average is: {average_of([-30,-20,50]):.2f}")
+
+def total_of(expenses):
+    total = 0
+    for item in expenses:
+        total=total+item
+    return total
+    
+    
+
+
+expense = []
+a = int(input("expenses : "))
+while a !=0:
+    expense.append(a)
+    a = int(input("Expense : "))
+
+if len(expense)==0:
+    print("No expense")
+else:
+    print(f"THE TOTAL IS : {Total_of(expense)}")
+    print(f"THE AVERAGE IS : {average_of(expense):.2f}")
+    print(f"THE LARGEST IS : {largest_of(expense)}")
+    print(f"THE SMALLEST IS : {smallest_of(expense)}")
+
